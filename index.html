@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chat UI</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 h-screen">
+
+<div class="flex h-full">
+
+  <!-- LEFT CONTACT LIST -->
+  <div class="w-1/4 bg-white border-r overflow-y-auto">
+
+    <div class="p-4 border-b font-semibold text-lg sticky top-0 bg-white">
+      Chats
+    </div>
+
+    <!-- CONTACT 1 -->
+    <div class="flex items-center gap-3 p-3 bg-gray-100 cursor-pointer">
+      <img src="https://i.pravatar.cc/40?img=1" class="rounded-full">
+      <div>
+        <h4 class="font-medium">Appa</h4>
+        <p class="text-sm text-gray-500">Typing...</p>
+      </div>
+    </div>
+
+    <!-- CONTACT 2 -->
+    <div class="flex items-center gap-3 p-3 hover:bg-gray-100 cursor-pointer">
+      <img src="https://i.pravatar.cc/40?img=2" class="rounded-full">
+      <div>
+        <h4 class="font-medium">Amma</h4>
+        <p class="text-sm text-gray-500">Okay 👍</p>
+      </div>
+    </div>
+
+    <!-- CONTACT 3 -->
+    <div class="flex items-center gap-3 p-3 hover:bg-gray-100 cursor-pointer">
+      <img src="https://i.pravatar.cc/40?img=3" class="rounded-full">
+      <div>
+        <h4 class="font-medium">Akka</h4>
+        <p class="text-sm text-gray-500">See you</p>
+      </div>
+    </div>
+
+    <!-- CONTACT 4 -->
+    <div class="flex items-center gap-3 p-3 hover:bg-gray-100 cursor-pointer">
+      <img src="https://i.pravatar.cc/40?img=4" class="rounded-full">
+      <div>
+        <h4 class="font-medium">Anna</h4>
+        <p class="text-sm text-gray-500">Call me</p>
+      </div>
+    </div>
+
+    <!-- CONTACT 5 -->
+    <div class="flex items-center gap-3 p-3 hover:bg-gray-100 cursor-pointer">
+      <img src="https://i.pravatar.cc/40?img=5" class="rounded-full">
+      <div>
+        <h4 class="font-medium">Bestie</h4>
+        <p class="text-sm text-gray-500">😂😂</p>
+      </div>
+    </div>
+
+    <!-- CONTACT 6 -->
+    <div class="flex items-center gap-3 p-3 hover:bg-gray-100 cursor-pointer">
+      <img src="https://i.pravatar.cc/40?img=6" class="rounded-full">
+      <div>
+        <h4 class="font-medium">College Friend</h4>
+        <p class="text-sm text-gray-500">Assignment?</p>
+      </div>
+    </div>
+
+    <!-- CONTACT 7 -->
+    <div class="flex items-center gap-3 p-3 hover:bg-gray-100 cursor-pointer">
+      <img src="https://i.pravatar.cc/40?img=7" class="rounded-full">
+      <div>
+        <h4 class="font-medium">Team Lead</h4>
+        <p class="text-sm text-gray-500">Update?</p>
+      </div>
+    </div>
+
+    <!-- CONTACT 8 -->
+    <div class="flex items-center gap-3 p-3 hover:bg-gray-100 cursor-pointer">
+      <img src="https://i.pravatar.cc/40?img=8" class="rounded-full">
+      <div>
+        <h4 class="font-medium">Mentor</h4>
+        <p class="text-sm text-gray-500">Good work</p>
+      </div>
+    </div>
+
+    <!-- CONTACT 9 -->
+    <div class="flex items-center gap-3 p-3 hover:bg-gray-100 cursor-pointer">
+      <img src="https://i.pravatar.cc/40?img=9" class="rounded-full">
+      <div>
+        <h4 class="font-medium">Support</h4>
+        <p class="text-sm text-gray-500">How can I help?</p>
+      </div>
+    </div>
+
+    <!-- CONTACT 10 -->
+    <div class="flex items-center gap-3 p-3 hover:bg-gray-100 cursor-pointer">
+      <img src="https://i.pravatar.cc/40?img=10" class="rounded-full">
+      <div>
+        <h4 class="font-medium">Project Group</h4>
+        <p class="text-sm text-gray-500">Meeting at 5</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- RIGHT CHAT AREA -->
+  <div class="w-3/4 flex flex-col">
+
+    <!-- CHAT HEADER -->
+    <div class="bg-white p-4 border-b font-semibold">
+      Appa
+    </div>
+
+    <!-- MESSAGES -->
+    <div class="flex-1 p-4 space-y-3 overflow-y-auto">
+
+      <div class="flex items-start">
+        <div class="bg-gray-200 px-4 py-2 rounded-lg">
+          Have you eaten?
+        </div>
+      </div>
+
+      <div class="flex justify-end">
+        <div class="bg-blue-600 text-white px-4 py-2 rounded-lg">
+          Yes Appa 😊
+        </div>
+      </div>
+
+    </div>
+
+    <!-- INPUT -->
+    <div class="bg-white p-3 border-t flex gap-2">
+      <input
+        type="text"
+        placeholder="Type a message..."
+        class="flex-1 border rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+      >
+      <button class="bg-blue-600 text-white px-4 py-2 rounded-lg">
+        Send
+      </button>
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
